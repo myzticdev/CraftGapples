@@ -12,6 +12,8 @@ Craft one **enchanted golden apple** (Notch apple) with one apple and eight gold
 
 Place the ingredients manually in a crafting table. The regular golden apple still uses eight gold ingots. CraftGapples adds one recipe and requires no mods or resource pack. The recipe does not automatically unlock in the recipe book.
 
+![Crafting an enchanted golden apple with eight gold blocks and one apple](docs/CraftGapples-crafting-table.png)
+
 ## Downloads
 
 Use [GitHub Releases](https://github.com/myzticdev/CraftGapples/releases). Development builds are available from the latest successful [Build and validate workflow](https://github.com/myzticdev/CraftGapples/actions/workflows/ci.yml).
